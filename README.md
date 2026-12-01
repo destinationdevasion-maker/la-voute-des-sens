@@ -63,7 +63,7 @@ Le site est en production sur `lavoutedessens.com` (déploiement automatique Hos
 ## Avis
 
 La section témoignages reprend de **vrais commentaires de votre annonce Airbnb**
-(Mango, Nicolas, Shanon, Mathieu), avec la note **5,0/5 sur 19 commentaires**, les badges
+(Mango, Nicolas, Shanon, Mathieu), avec la note **5,0/5 sur 20 commentaires**, les badges
 *Coup de cœur voyageurs* et *Superhôte*. La note est aussi déclarée en `aggregateRating`
 dans les données structurées — c'est un signal fort pour Google et les assistants IA.
 Les avis sont traduits en anglais avec la mention « translated from French ».
